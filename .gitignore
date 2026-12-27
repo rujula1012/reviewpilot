@@ -221,3 +221,27 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ==================================
+# ReviewPilot-specific configuration
+# ==================================
+
+# GitHub App private keys
+*.pem
+*.key
+
+# Additional environment files
+.env.*
+!.env.example
+
+# Next.js frontend
+node_modules/
+.next/
+out/
+.vercel/
+*.tsbuildinfo
+next-env.d.ts
+
+# Local repository indexing and caching
+.repo-cache/
+.index-cache/
